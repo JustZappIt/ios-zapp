@@ -27,13 +27,14 @@ zappMessaging=58f3cc72792d5efe663ebb4fd397f845dfcec2ac
 # zcash-swift-wallet-sdk — sibling LOCAL Swift package; run Scripts/bootstrap-zcash-sdk.sh
 # after a fresh clone. Build with NO --slipstream.
 #
-# The pin is branch `feature/nu7-mainnet`, hosted on our PUBLIC fork: `zapp/sdk-mit-on-main`
+# The pin is branch `feature/nu8-mainnet`, hosted on our PUBLIC fork: `zapp/sdk-mit-on-main`
 # (SDK origin/main with our fork commits replayed on top) moved onto librustzcash's NU7
-# releases. Upstream carries none of it, so a clone of zcash/zcash-swift-wallet-sdk cannot
-# resolve this SHA.
+# releases, then onto its own NU8 backport to the 0.25 line (librustzcash bfb6f9e; mainnet
+# 3,685,000, testnet 4,726,000). Upstream carries none of it, so a clone of
+# zcash/zcash-swift-wallet-sdk cannot resolve this SHA.
 #
 # There is no upstream release to go back to. 4.0.0 is upstream's last, and it does not know
-# NU7, so a build on it cannot sync. Its successor, zodl-inc/zodl-swift-wallet-sdk, is
+# NU7 or NU8, so a build on it cannot sync. Its successor, zodl-inc/zodl-swift-wallet-sdk, is
 # AGPL-3.0-only, and its LICENSE-EXCEPTIONS.md grants no App Store permission to anyone but
 # Znewco, so moving to it is a licensing decision, not a routine bump.
 #
@@ -55,4 +56,4 @@ zappMessaging=58f3cc72792d5efe663ebb4fd397f845dfcec2ac
 # line's newer librustzcash generation. We do not ship that variant.
 #
 # GitHub: https://github.com/JustZappIt/zcash-swift-wallet-sdk
-zcashSwiftWalletSdk=6c895f29b02c1aee6f4fe943d1987bfecb609a67
+zcashSwiftWalletSdk=3ad4975cd348022c5028d2fb933545bbda18112c
