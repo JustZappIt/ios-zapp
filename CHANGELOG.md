@@ -69,6 +69,7 @@ directly impact users rather than highlighting other crucial architectural updat
 - [ZAPP-1] Your You tab now shows your chat QR code in place of the initials tile, so someone can scan you without you having to find the code first.
 
 ### Changed
+- [P2P] Buying ZEC through P2P now identifies Zapp to P2P's fraud screening, which refuses unidentified requests from December 18. Without it a purchase would still go ahead, but without being screened.
 - [NU7] Coinholder Polling is not offered for now, because the NU7 wallet SDK does not include shielded voting yet. Nothing was deleted, and resetting the wallet still clears what voting stored.
 - [PAY] Pay now uses Android's scrolling home layout, migration card, shielding explanation and sync-error remedies. Send and Swap use Review, with swap slippage in the bottom bar; Receive uses a shorter address display, and requests go from amount and optional note straight to the shareable QR. Merchant payments always ask for confirmation, with clearer recovery for payments in progress.
 - [PARITY] The You tab now matches Android: "Base account" shows when a cash-out is still in progress, the P2P payment method and local currency rows name what you picked, and the Privacy and Wallet rows follow Android's order. The Wallet group is hidden until a wallet exists.
